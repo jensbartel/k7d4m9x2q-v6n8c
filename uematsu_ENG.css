@@ -194,6 +194,7 @@ main, .page-intro {
 .two-in-row {
   width: 80%;
   margin: 0 auto 2rem;
+  font-family: Arial, Helvetica, sans-serif;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -221,6 +222,7 @@ main, .page-intro {
 }
 
 .works-grid {
+  font-family: Arial, Helvetica, sans-serif;
   width: 80%;
   margin: 0 auto 2rem;
   display: grid;
