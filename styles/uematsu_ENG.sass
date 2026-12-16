@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap')
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@100;200;300&display=swap')
+
+// variables
+$secondary-grey: #999999
+$dark-grey: #333
+$element-bottom-margin: 4rem
+$display-font: 'Arima Madurai', cursive
+$quote-font: 'Work Sans', sans-serif
+
+// mixin
+@mixin default-flexbox
+    display: flex
+    justify-content: center
+    align-items: center
+    font-family: "Arimo", Arial, Helvetica, sans-serif
+
+@mixin quote-text
+    font-family: $display-font
+    font-size: 1.6rem
+    font-weight: 200
+    color: $secondary-grey
+
+@mixin caption-text
+    font-size: 0.8rem
+    padding-top: 0.25rem
+    font-weight: 400
+
+
+html 
+    scroll-behavior: smooth
+    
+*
+    margin: 0
+    padding: 0
+
+img
+    display: block
+
+.top-fab
+    @include default-flexbox    
+    position: fixed
+    z-index: 999
+    right: 2.5vw
+    bottom: 2.5vw
+    background-color: $secondary-grey
+    color: #fff
+    width: 60px
+    height: 60px
+    border-radius: 50%
+    opacity: 0
+    transition: 0.25s ease-in-out
+    cursor: pointer
+    p
+        font-family: "Arimo", Arial, Helvetica, sans-serif
+        letter-spacing: 1px
+
+
+
+// HEADER SECTION
+.title
+    position: fixed
+    z-index: 10
+    width: 100vw 
+    top: 1.5rem
+    @include default-flexbox   
+    p
+        font-size: 1.6rem
+        text-align: center
+        transition: 0.5s
+    .fade-title
+        opacity: 0
+
+header
+    position: relative
+    top: 0
+    z-index: 99
+    display: flex
+    justify-content: space-between
+    align-items: center
+    max-width: 1280px
+    margin: auto
+
+.logo
+    width: 200px
+    overflow-x: hidden
+    padding: 1rem 4rem
+    display: flex
+    justify-content: center
+    align-items: center
+    a
+        img
+            width: 270px
+
+.login-stuff
+    display: flex
+    justify-content: space-between
+    align-items: center
+    padding: 0.25rem 4rem 0 0
+    font-family: "Arimo", Arial, Helvetica, sans-serif
+    font-size: 0.75rem
+    a
+        text-decoration: none
+        cursor: pointer
+        color: #000
+        transition: 0.5rem
+        &:first-child
+            margin-right: 1rem
+        &:hover
+            color: $dark-grey
+
+main, .page-intro
+    max-width: 1280px
+    margin: auto
+
+
+// MAIN VISUAL
+.main-visual
+    @include default-flexbox   
+    margin: 4rem auto 0
+    width: 80%  
+    img
+        width: 100%
+        display: block
+
+// EXHIBITION INTRO
+.exhibition-title
+    @include default-flexbox   
+    flex-direction: column
+    margin: 2rem 0
+    p
+        font-weight: 500
+        font-size: 1.4rem
+        &:last-child
+            margin-top: 0.5rem
+            font-size: 0.75rem
+            line-height: 1.2
+            text-align: center
+
+.intro-text
+    font-family: "Arimo", Arial, Helvetica, sans-serif
+    font-size: 0.9rem
+    width: 50%
+    margin: auto
+    line-height: 1.2
+    text-align: left
+
+// ACTION BUTTONS
+.action-buttons--top, .action-buttons--bottom    
+    @include default-flexbox
+    flex-direction: column
+    margin: $element-bottom-margin 0 6rem
+    a
+        background-color: #000
+        font-size: .75rem
+        border-radius: 5px
+        border: none
+        padding: 0.75rem
+        width: 400px
+        transition: 0.25s
+        cursor: pointer 
+        text-decoration: none
+        color: #fff
+        text-align: center
+        &:hover
+            // box-shadow: 0 0 10px $secondary-grey
+            color: $secondary-grey
+        &:first-child            
+            margin-bottom: 1rem
+
+.action-buttons--bottom 
+    margin: 6rem 0 1rem    
+
+#works, #chronology
+    padding-top: 2.5rem
+    margin-top: -2.5rem
+    opacity: 0
+    
+
+// CATALOG SECTION
+.two-in-row
+    width: 80%
+    margin: 0 auto 2rem
+    @include default-flexbox
+    justify-content: space-between         
+    figure
+        width: 48%
+        a
+            text-decoration: none
+            color: #000
+            img
+                width: 100%
+                transition: 0.5s
+                &:hover
+                    opacity: 0.9
+            figcaption
+                @include caption-text   
+
+.three-in-row
+    width: 80%
+    margin: 0 auto 2rem
+    @include default-flexbox
+    justify-content: space-between
+    figure
+        width: 30%
+        a
+            text-decoration: none
+            color: #000
+            img
+                width: 100%
+                transition: 0.5s
+                &:hover
+                    opacity: 0.9
+            figcaption
+                @include caption-text
+
+// HIGHLIGHT IMAGE
+.large-image
+    max-width: 1280px
+    margin-top: 4rem
+    img
+        width: 100%
+    figcaption
+        margin-top: 0.25rem
+        font-family: "Arimo", Arial, Helvetica, sans-serif
+        font-size: 0.8rem
+
+.quote, .quote-author
+    margin-top: 4rem
+    letter-spacing: -1px
+    font-family: $quote-font
+    font-weight: 200
+    font-size: 2.5rem
+
+.quote-author
+    font-size: 1.8rem
+    text-align: right
+    margin-bottom: 6rem
+
+
+// CHRONOLOGY
+.chronology-title
+    @include default-flexbox   
+    flex-direction: column
+    margin: 6rem 0 2rem
+    p
+        font-weight: 500
+        font-size: 1rem
+
+.chronology
+    width: 50%
+    margin: 0 auto 8rem
+    font-size: 0.9rem
+    .chronology-row
+        display: flex
+        flex-direction: row
+        margin-bottom: 0.05rem
+        div
+            font-family: "Arimo", Arial, Helvetica, sans-serif
+            &:first-child
+                width: 15%
+            &:last-child
+                width: 85%
+            
+                
+
+footer
+    color: #000
+    font-size: 0.75rem
+    font-weight: 500
+    width: 100%
+    min-height: 100px
+    @include default-flexbox
+
+        
+    
