@@ -313,4 +313,32 @@ footer {
   font-family: "Arimo", Arial, Helvetica, sans-serif;
 }
 
+@media screen and (max-width: 767px) {
+  header {
+    display: flex;
+    flex-direction: column;
+  }
+  .title {
+    top: 5rem;
+  }
+  .logo {
+    width: 70%;
+  }
+  .login-stuff {
+    display: none;
+  }
+  .main-visual {
+    width: 100%;
+  }
+  .intro-text {
+    width: 90%;
+    font-size: 1rem;
+    line-height: 1.25;
+  }
+  .action-buttons--top a, .action-buttons--bottom a {
+    width: 80%;
+    font-size: 0.9rem;
+  }
+}
+
 /*# sourceMappingURL=uematsu_ENG.css.map */
