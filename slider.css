@@ -1,9 +1,3 @@
-body {
-  font-family: Arial, sans-serif;
-  padding: 0;
-  margin: 0;
-}
-
 .space-before {
   height: 400px;
   text-align: center;
@@ -15,6 +9,7 @@ body {
 }
 
 .slider-area {
+  border: 5px solid red;
   width: 100vw;
   overflow-y: hidden;
   box-sizing: border-box;
@@ -51,6 +46,29 @@ body {
 
 .grabbing {
   cursor: grabbing;
+}
+
+@media screen and (max-width: 767px) {
+  .space-before {
+    height: 150px;
+    padding-top: 2rem;
+  }
+  .space-after {
+    height: 150px;
+  }
+  .slider-area {
+    margin-bottom: 4rem;
+  }
+  .slide {
+    width: 90vw;
+    padding: 0.5rem;
+    transform: translateX(-175vw);
+  }
+  .dummy-slide {
+    width: 90vw;
+    height: auto;
+    padding: 0.5rem;
+  }
 }
 
 /*# sourceMappingURL=slider.css.map */

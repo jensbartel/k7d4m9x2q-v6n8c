@@ -1,8 +1,3 @@
-body
-    font-family: Arial, sans-serif
-    padding: 0
-    margin: 0
-
 .space-before
     height: 400px
     text-align: center
@@ -14,6 +9,7 @@ body
 
 // SLIDER
 .slider-area
+    border: 5px solid red
     width: 100vw
     overflow-y: hidden
     box-sizing: border-box
@@ -32,13 +28,6 @@ body
     padding: 1rem
     user-select: none
     transform: translateX(-115vw) // 66vw - 17vw + 66vw
-    // need only temporarily ↓
-    // &:first-child
-    //     border: 2px blue solid
-    // &:last-child
-    //     border: 2px red solid
-    // &:nth-child(2)
-    //     border: 2px green solid
     img
         width: 100%
         transition: transform 0.3s ease-in-out
@@ -52,3 +41,24 @@ body
 
 .grabbing
   cursor: grabbing
+
+@media screen and (max-width: 767px)
+    .space-before
+        height: 150px
+        padding-top: 2rem
+
+    .space-after
+        height: 150px
+
+    .slider-area
+        margin-bottom: 4rem
+
+    .slide
+        width: 90vw
+        padding: 0.5rem
+        transform: translateX(-175vw)
+
+    .dummy-slide
+        width: 90vw
+        height: auto
+        padding: 0.5rem

@@ -26,9 +26,14 @@ $quote-font: 'Work Sans', sans-serif
     padding-top: 0.25rem
     font-weight: 400
 
+body
+    width: 100%
 
 html 
     scroll-behavior: smooth
+    
+html, body
+    overscroll-behavior-x: none
     
 *
     margin: 0
@@ -196,13 +201,16 @@ main, .page-intro
             figcaption
                 @include caption-text   
 
-.three-in-row
+
+.works-grid
     width: 80%
     margin: 0 auto 2rem
-    @include default-flexbox
-    justify-content: space-between
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+    column-gap: 5%
+    row-gap: 2rem
     figure
-        width: 30%
+        margin: 0
         a
             text-decoration: none
             color: #000

@@ -1,7 +1,15 @@
 @import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@100;200;300&display=swap");
+body {
+  width: 100%;
+}
+
 html {
   scroll-behavior: smooth;
+}
+
+html, body {
+  overscroll-behavior-x: none;
 }
 
 * {
@@ -212,30 +220,29 @@ main, .page-intro {
   font-weight: 400;
 }
 
-.three-in-row {
+.works-grid {
   width: 80%;
   margin: 0 auto 2rem;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-family: "Arimo", Arial, Helvetica, sans-serif;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 5%;
+  row-gap: 2rem;
 }
-.three-in-row figure {
-  width: 30%;
+.works-grid figure {
+  margin: 0;
 }
-.three-in-row figure a {
+.works-grid figure a {
   text-decoration: none;
   color: #000;
 }
-.three-in-row figure a img {
+.works-grid figure a img {
   width: 100%;
   transition: 0.5s;
 }
-.three-in-row figure a img:hover {
+.works-grid figure a img:hover {
   opacity: 0.9;
 }
-.three-in-row figure a figcaption {
+.works-grid figure a figcaption {
   font-size: 0.8rem;
   padding-top: 0.25rem;
   font-weight: 400;
@@ -323,6 +330,11 @@ footer {
   }
   .logo {
     width: 70%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .logo img {
+    height: auto;
   }
   .login-stuff {
     display: none;
@@ -335,9 +347,57 @@ footer {
     font-size: 1rem;
     line-height: 1.25;
   }
+  .action-buttons--top, .action-buttons--bottom {
+    margin-top: 3rem;
+  }
   .action-buttons--top a, .action-buttons--bottom a {
     width: 80%;
     font-size: 0.9rem;
+  }
+  .works-grid {
+    width: 90%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .two-in-row {
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 5%;
+  }
+  .two-in-row figure {
+    width: 100%;
+    margin: 0;
+  }
+  .large-image {
+    width: 100%;
+    margin-top: 2rem;
+  }
+  .large-image figcaption {
+    padding: 0 2.5%;
+  }
+  .chronology-title {
+    margin-top: 3rem;
+  }
+  .chronology-title p {
+    font-size: 1.5rem;
+  }
+  .chronology {
+    width: 90%;
+    font-size: 1rem;
+    line-height: 1.25;
+    margin-bottom: 4rem;
+  }
+  .chronology .chronology-row {
+    margin-bottom: 0.2rem;
+  }
+  .quote {
+    width: 90%;
+    padding: 0 5%;
+    font-size: 2rem;
+  }
+  .quote-author {
+    padding-right: 5%;
+    margin: 2rem 0 4rem;
   }
 }
 
